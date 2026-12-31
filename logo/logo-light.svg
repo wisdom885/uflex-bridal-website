@@ -13,8 +13,7 @@
     <circle cx="0" cy="0" r="6" fill="#c9a45c"/>
   </g>
   <path d="M150 78 q16 2 22 16 q-16 0 -22 -16" fill="#7ba58d"/>
-  <text x="262" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="72" letter-spacing="10" fill="#fdf8f3">UFLEX</text>
-  <text x="266" y="162" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="22" fill="#e8a7b8">BRIDAL</text>
+  <text x="262" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="72" letter-spacing="10" fill="#fdf8f3">UFLEX5</text>
   <line x1="266" y1="184" x2="470" y2="184" stroke="#c9a45c" stroke-width="2"/>
   <text x="266" y="212" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="4" fill="#d8e4db">ACCESSORIES · DECOR · TRAINING</text>
 </svg>

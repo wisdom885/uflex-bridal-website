@@ -1,6 +1,6 @@
-# Uflex Bridal Website
+# Uflex5 Website
 
-One-page website for Uflex Bridal — bridal accessories, wedding/church
+One-page website for Uflex5 — bridal accessories, wedding/church
 decor, and training in Takoradi, Ghana.
 
 - Phone / WhatsApp: 0546 372 448
