@@ -15,5 +15,5 @@
   <path d="M150 78 q16 2 22 16 q-16 0 -22 -16" fill="#7ba58d"/>
   <text x="262" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="72" letter-spacing="10" fill="#4ade80">UFLEX5</text>
   <line x1="266" y1="184" x2="470" y2="184" stroke="#c9a45c" stroke-width="2"/>
-  <text x="266" y="212" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="4" fill="#d8e4db">ACCESSORIES · DECOR · TRAINING</text>
+  <text x="266" y="212" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="4" fill="#f3e6dc" font-weight="600">ACCESSORIES · DECOR · TRAINING</text>
 </svg>
