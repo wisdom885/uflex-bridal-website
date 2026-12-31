@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" role="img" aria-label="Uflex Bridal logo, light version for dark backgrounds">
+  <circle cx="120" cy="120" r="104" fill="#fdf8f3"/>
+  <circle cx="120" cy="120" r="104" fill="none" stroke="#c9a45c" stroke-width="3"/>
+  <circle cx="120" cy="120" r="92" fill="none" stroke="#c9a45c" stroke-width="1" opacity="0.65"/>
+  <path d="M82 62 V128 a38 38 0 0 0 76 0 V62" fill="none" stroke="#1f4d3a" stroke-width="13" stroke-linecap="round"/>
+  <path d="M120 166 V196" stroke="#c9a45c" stroke-width="3" stroke-linecap="round"/>
+  <g transform="translate(164 54)">
+    <circle cx="0" cy="-13" r="10" fill="#e8a7b8"/>
+    <circle cx="12" cy="-4" r="10" fill="#d98a9e"/>
+    <circle cx="8" cy="11" r="10" fill="#e8a7b8"/>
+    <circle cx="-8" cy="11" r="10" fill="#d98a9e"/>
+    <circle cx="-12" cy="-4" r="10" fill="#f0c3cf"/>
+    <circle cx="0" cy="0" r="6" fill="#c9a45c"/>
+  </g>
+  <path d="M150 78 q16 2 22 16 q-16 0 -22 -16" fill="#7ba58d"/>
+  <text x="262" y="112" font-family="Georgia, 'Times New Roman', serif" font-size="72" letter-spacing="10" fill="#fdf8f3">UFLEX</text>
+  <text x="266" y="162" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="22" fill="#e8a7b8">BRIDAL</text>
+  <line x1="266" y1="184" x2="470" y2="184" stroke="#c9a45c" stroke-width="2"/>
+  <text x="266" y="212" font-family="Helvetica, Arial, sans-serif" font-size="15" letter-spacing="4" fill="#d8e4db">ACCESSORIES · DECOR · TRAINING</text>
+</svg>
