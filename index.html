@@ -131,6 +131,16 @@
   .reveal3d{opacity:0;transform:rotateX(14deg) translateY(36px);transition:opacity .8s ease,transform .8s ease}
   .reveal3d.in{opacity:1;transform:none}
   @media(prefers-reduced-motion:reduce){.card,.tile,.step,.btn{transition:none}.reveal3d{opacity:1;transform:none}}
+
+  /* 3D on touch devices: gentle float + press tilt */
+  @media(pointer:coarse){
+    .card,.tile,.step{animation:float3d 5s ease-in-out infinite}
+    .tiles .tile:nth-child(2n),.cards .card:nth-child(2n),.grid .card:nth-child(2n){animation-delay:1.2s}
+    .tiles .tile:nth-child(3n),.steps .step:nth-child(2n){animation-delay:2.4s}
+    .card:active,.tile:active,.step:active{animation:none;transform:perspective(900px) rotateX(6deg) rotateY(-6deg) scale(.98)}
+  }
+  @keyframes float3d{0%,100%{transform:perspective(1000px) rotateY(-3deg) rotateX(2deg) translateY(0)}50%{transform:perspective(1000px) rotateY(3deg) rotateX(-2deg) translateY(-7px)}}
+  @media(prefers-reduced-motion:reduce){.card,.tile,.step{animation:none}}
 </style>
 </head>
 <body>
