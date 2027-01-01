@@ -169,6 +169,29 @@
   footer .credit{opacity:.75;font-size:.85rem;margin-top:14px}
   footer .credit a{text-decoration:underline}
   @media(max-width:640px){section{padding-top:64px;padding-bottom:64px}}
+</style><style>/* css polish v2 */
+  ::selection{background:#c9a45c;color:#1f4d3a}
+  :focus-visible{outline:3px solid #c9a45c;outline-offset:3px;border-radius:6px}
+  .nav-links a{position:relative;padding-bottom:4px}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--gold);transition:width .3s ease}
+  .nav-links a:hover::after{width:100%}
+  h2{position:relative}
+  section h2::after{content:"";display:block;width:72px;height:3px;margin:18px auto 0;border-radius:999px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .about h2::after{margin-left:auto;margin-right:auto}
+  .btn{position:relative;overflow:hidden;letter-spacing:.02em}
+  .btn::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .6s ease}
+  .btn:hover::after{left:130%}
+  .card,.tile,.step{transition:transform .35s ease,box-shadow .35s ease}
+  .card:hover,.step:hover{box-shadow:0 28px 60px rgba(31,77,58,.16)}
+  .tile img{transition:transform .8s ease}
+  .tile:hover img{transform:scale(1.06)}
+  input,select,textarea{border:1.5px solid #e3d5c8;border-radius:12px;padding:13px 15px;font:inherit;background:#fff;transition:border-color .25s,box-shadow .25s;width:100%}
+  input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(201,164,92,.18);outline:none}
+  label{font-weight:600;color:var(--green);font-size:.92rem}
+  .faq details{transition:box-shadow .3s}
+  .faq details[open]{box-shadow:0 16px 40px rgba(43,36,38,.08);border-color:#e8d9bd}
+  .trust span{backdrop-filter:blur(6px)}
+  @media(prefers-reduced-motion:reduce){.btn::after,.tile img{transition:none}}
 </style></head>
 <body>
 
